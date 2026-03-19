@@ -1,4 +1,4 @@
-# ✋ Gesture-to-Speech System
+# ✋ AI-Based-Sign-Language-to-Speech-Conversion-System-for-Speech-Impaired-Individuals
 ### Real-time assistive communication for speech-impaired individuals
 
 ---
